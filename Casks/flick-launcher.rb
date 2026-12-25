@@ -1,6 +1,6 @@
 cask "flick-launcher" do
-  version "0.4.0"
-  sha256 "8d4edf822caec03d202f2a6c50b4219812af0920fcc940c5199187069d7cab1f"
+  version "0.4.1"
+  sha256 "5f6ae395ee06efd37ee66e2e863b3639a25f528548e1528ab612d2c4146bfc49"
 
   url "https://github.com/11me/flick/releases/download/v#{version}/Flick-#{version}-arm64.zip"
   name "Flick"
